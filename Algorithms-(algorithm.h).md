@@ -2,7 +2,7 @@ Algorithms are declared in `namespace pipe::algorithm`. Pipe currently implement
 
 * [[accumulate]] combines all elements yielded by the input generator using the given `BinaryOperation` starting from a given `initial_value` 
 * [[all]] returns `true` if the given `Predicate` returns `true` for all elements yielded by the input generator
-* [[collect]] inserts all elements yielded by the input generator to the given `OutputIterator`
+* [[collect]] inserts all elements yielded by the input generator into the given `OutputIterator`
 * [[drop_n]] skips `n` elements yielded by the input generator and yields the remaining elements
 * [[drop_until]] skips elements yielded by the input generator until the given `Predicate` returns `true` for an element, then yields the remaining elements
 * [[drop_while]] skips elements yielded by the input generator while the given `Predicate` returns `true` for an element, then yields the remaining elements
