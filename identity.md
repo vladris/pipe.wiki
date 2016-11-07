@@ -10,5 +10,6 @@ Represents a functor which accepts one argument and returns it.
 
 ```c++
 identity id { };
-int out = id(42); // out is 42
+int out = id(42);
+// out is 42
 ```
