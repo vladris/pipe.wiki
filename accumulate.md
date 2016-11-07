@@ -5,7 +5,7 @@ template <typename T, typename BinaryOperation>
 auto accumulate(T initial_value, BinaryOperation op);
 ```
 
-`accumulate` returns an object which can act as a right-hand-side when applying `operator|` to a generator. When applied, it combines all elements yielded by the input generator using the given `BinaryOperation` starting from the given `initial_value`.
+`accumulate` returns an object which can act as a rhs when applying `operator|` to a lhs generator. When applied, it combines all elements yielded by the input generator using the given `BinaryOperation` starting from the given `initial_value`.
 
 **Example:**
 
