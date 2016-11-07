@@ -7,7 +7,7 @@ Algorithms are declared in `namespace pipe::algorithm`. Pipe currently implement
 * [[drop_until]] skips elements yielded by the input generator until the given `Predicate` returns `true` for an element, then yields the remaining elements
 * [[drop_while]] skips elements yielded by the input generator while the given `Predicate` returns `true` for an element, then yields the remaining elements
 * [[filter]] filters out elements yielded by the input generator that don't conform to the given `Predicate`, yielding the remaining elements
-* [[for_each]] applies the given function to each element yielded by the input generator
+* [[for_each]] applies the given `UnaryFunction` to each element yielded by the input generator
 * [[fold]] combines all elements yielded by the input generator using the given `BinaryOperation`, returns the generator's value type default value if no elements are generated
 * [[length]] returns the number of elements yielded by the input generator 
 * [[map]] applies the given `UnaryOperation` to each element yielded by the input generator and yields the results
