@@ -11,6 +11,6 @@ auto drop_until(Predicate pred);
 
 ```c++
 std::vector<int> out { };
-count<int>() | take_n(6) | drop_while([](auto& item) { return item < 3; }) | collect(std::back_inserter(out));
+count<int>() | take_n(6) | drop_until([](auto& item) { return item > 2; }) | collect(std::back_inserter(out));
 // out contains { 3, 4, 5 }
 ```
