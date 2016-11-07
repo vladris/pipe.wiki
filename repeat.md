@@ -12,5 +12,6 @@ auto repeat(Func func) -> Generator<typename std::result_of<Func()>::type, Alloc
 
 ```c++
 std::vector<int> out { };
-repeat(constant(42)) | take_n(5) | collect(std::back_inserter(out)); // out will contain { 42, 42, 42, 42, 42 }
+repeat(constant(42)) | take_n(5) | collect(std::back_inserter(out)); 
+// out contains { 42, 42, 42, 42, 42 }
 ```
