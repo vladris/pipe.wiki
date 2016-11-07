@@ -1,6 +1,5 @@
 Header `pipe/functional.h`, in `namespace pipe::functional`.
 
-
 ```c++
 template <typename Predicate>
 auto negate(Predicate pred);
