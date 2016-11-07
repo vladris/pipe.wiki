@@ -26,7 +26,34 @@ Add the `include` directory to the compiler include path. Using VS 2015 Update 3
 The library has the following public headers:
 
 * [[algorithm.h]] providing algorithms that work on generators
+    * [[accumulate]]
+    * [[all]]
+    * [[collect]]
+    * [[drop_n]]
+    * [[drop_until]]
+    * [[drop_while]]
+    * [[filter]]
+    * [[for_each]]
+    * [[fold]]
+    * [[length]]
+    * [[map]]
+    * [[max]]
+    * [[min]]
+    * [[none]]
+    * [[some]]
+    * [[take_n]]
+    * [[take_until]]
+    * [[take_while]]
+    * [[zip_with]]
 * [[functional.h]] providing a set of useful functors
+    * [[constant]]
+    * [[countdown]]
+    * [[counter]]
+    * [[identity]]
+    * [[negate]]
 * [[generator.h]] providing functions to create generators
+    * [[count]]
+    * [[repeat]]
+    * [[to_generator]]
 * [[traits.h]] providing type traits used by the library
-
+    * [[is_generator]]
