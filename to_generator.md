@@ -24,5 +24,6 @@ The third version returns an internal type which can be used on the right hand s
 
 ```c++
 std::vector<int> in { 1, 2, 3 };
-auto gen = in | to_generator(); // `gen` is a generator over `in` and yields its values
+auto gen = in | to_generator(); 
+// `gen` is a generator over `in` and yields its values
 ```
