@@ -28,5 +28,5 @@ struct pipe::is_generator<custom_gen<T>>
     static const bool value = true;
 };
 
-// objects of type custom_gen<T> can now act as lhs for Pipe algorithms
+// objects of type custom_generator<T> can now act as lhs for Pipe algorithms
 ```
