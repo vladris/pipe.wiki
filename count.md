@@ -13,5 +13,6 @@ auto count(T initial_value = T {}) -> Generator<T, Allocator>;
 
 ```c++
 std::vector<int> out { }
-count<int>(-5) | take_n(5) | collect(std::back_inserter(out)); // out will contain { -5, -4, -3, -2, -1 }
+count<int>(-5) | take_n(5) | collect(std::back_inserter(out)); 
+// out contains { -5, -4, -3, -2, -1 }
 ```
