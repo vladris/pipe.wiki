@@ -57,3 +57,5 @@ The library has the following public headers:
     * [[to_generator]]
 * [[traits.h]] providing type traits used by the library:
     * [[is_generator]]
+
+Pipe works out of the box with std::(experimental::)generator but can also support [[using custom generator types]].
