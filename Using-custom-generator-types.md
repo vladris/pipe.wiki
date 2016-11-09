@@ -11,7 +11,7 @@ struct custom_generator
     // Custom generator implementation ...
 };
 
-// Function using custom generator type
+// Function producing custom generator type
 auto custom_count() -> custom_generator<int>
 {
     for (int i = 0;; i++)
